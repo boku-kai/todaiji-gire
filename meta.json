@@ -1,0 +1,122 @@
+{
+ "id": "w141",
+ "repo": "todaiji-gire",
+ "repository": "https://github.com/boku-kai/todaiji-gire",
+ "title": "東大寺切",
+ "writer": "",
+ "script": "仮名",
+ "era": "平安",
+ "country": "日本",
+ "license": {
+  "images": "CC0 1.0",
+  "url": "https://creativecommons.org/publicdomain/zero/1.0/deed.ja",
+  "text": "CC0 1.0 (README・JSON)"
+ },
+ "images": [
+  {
+   "file": "images/01.jpg",
+   "thumb": "thumbs/01.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E4%BC%9D%E6%BA%90%E4%BF%8A%E9%A0%BC_%E3%80%8E%E4%B8%89%E5%AE%9D%E7%B5%B5%E8%A9%9E%E3%80%8F_%EF%BC%88%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%88%87%EF%BC%89-Page_from_the_Illustrations_and_Explanations_of_the_Three_Jewels_(Sanb%C5%8D_ekotoba),_known_as_the_T%C5%8Ddaiji_Fragment_(T%C5%8Ddaiji-gire)_MET_DP355493.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/3/36/%E4%BC%9D%E6%BA%90%E4%BF%8A%E9%A0%BC_%E3%80%8E%E4%B8%89%E5%AE%9D%E7%B5%B5%E8%A9%9E%E3%80%8F_%EF%BC%88%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%88%87%EF%BC%89-Page_from_the_Illustrations_and_Explanations_of_the_Three_Jewels_%28Sanb%C5%8D_ekotoba%29%2C_known_as_the_T%C5%8Ddaiji_Fragment_%28T%C5%8Ddaiji-gire%29_MET_DP355493.jpg",
+   "width": 2911,
+   "height": 3880,
+   "license": "CC0",
+   "artist": "Creator:Minamoto no Toshiyori",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "Japan; Hanging scroll; Calligraphy",
+   "date": "1120date QS:P571,+1120-00-00T00:00:00Z/9"
+  },
+  {
+   "file": "images/02.jpg",
+   "thumb": "thumbs/02.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E4%BC%9D%E6%BA%90%E4%BF%8A%E9%A0%BC_%E3%80%8E%E4%B8%89%E5%AE%9D%E7%B5%B5%E8%A9%9E%E3%80%8F_%EF%BC%88%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%88%87%EF%BC%89-Page_from_the_Illustrations_and_Explanations_of_the_Three_Jewels_(Sanb%C5%8D_ekotoba),_known_as_the_T%C5%8Ddaiji_Fragment_(T%C5%8Ddaiji-gire)_MET_DP355503.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/b/b8/%E4%BC%9D%E6%BA%90%E4%BF%8A%E9%A0%BC_%E3%80%8E%E4%B8%89%E5%AE%9D%E7%B5%B5%E8%A9%9E%E3%80%8F_%EF%BC%88%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%88%87%EF%BC%89-Page_from_the_Illustrations_and_Explanations_of_the_Three_Jewels_%28Sanb%C5%8D_ekotoba%29%2C_known_as_the_T%C5%8Ddaiji_Fragment_%28T%C5%8Ddaiji-gire%29_MET_DP355503.jpg",
+   "width": 1243,
+   "height": 3877,
+   "license": "CC0",
+   "artist": "Creator:Minamoto no Toshiyori",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "Japan; Hanging scroll; Calligraphy",
+   "date": "1120date QS:P571,+1120-00-00T00:00:00Z/9"
+  },
+  {
+   "file": "images/03.jpg",
+   "thumb": "thumbs/03.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E3%80%8E%E4%B8%89%E5%AE%9D%E7%B5%B5%E8%A9%9E%E3%80%8F%E6%96%AD%E7%B0%A1_%EF%BC%88%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%88%87%EF%BC%89-Page_from_Illustrations_and_Explanations_of_the_Three_Jewels_(Sanb%C5%8D_e-kotoba),_one_of_the_%E2%80%9CT%C5%8Ddaiji_Fragments%E2%80%9D_(T%C5%8Ddaiji-gire)_MET_DP358036.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/8/8c/%E3%80%8E%E4%B8%89%E5%AE%9D%E7%B5%B5%E8%A9%9E%E3%80%8F%E6%96%AD%E7%B0%A1_%EF%BC%88%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%88%87%EF%BC%89-Page_from_Illustrations_and_Explanations_of_the_Three_Jewels_%28Sanb%C5%8D_e-kotoba%29%2C_one_of_the_%E2%80%9CT%C5%8Ddaiji_Fragments%E2%80%9D_%28T%C5%8Ddaiji-gire%29_MET_DP358036.jpg",
+   "width": 1313,
+   "height": 3879,
+   "license": "CC0",
+   "artist": "Creator:Minamoto no Toshiyori",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "Japan; Page from book, mounted as hanging scroll; Calligraphy",
+   "date": "1120date QS:P571,+1120-00-00T00:00:00Z/9"
+  },
+  {
+   "file": "images/04.jpg",
+   "thumb": "thumbs/04.jpg",
+   "source": "https://commons.wikimedia.org/wiki/File:%E3%80%8E%E4%B8%89%E5%AE%9D%E7%B5%B5%E8%A9%9E%E3%80%8F%E6%96%AD%E7%B0%A1_%EF%BC%88%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%88%87%EF%BC%89-Page_from_Illustrations_and_Explanations_of_the_Three_Jewels_(Sanb%C5%8D_e-kotoba),_one_of_the_%E2%80%9CT%C5%8Ddaiji_Fragments%E2%80%9D_(T%C5%8Ddaiji-gire)_MET_DP358033.jpg",
+   "original": "https://upload.wikimedia.org/wikipedia/commons/5/50/%E3%80%8E%E4%B8%89%E5%AE%9D%E7%B5%B5%E8%A9%9E%E3%80%8F%E6%96%AD%E7%B0%A1_%EF%BC%88%E6%9D%B1%E5%A4%A7%E5%AF%BA%E5%88%87%EF%BC%89-Page_from_Illustrations_and_Explanations_of_the_Three_Jewels_%28Sanb%C5%8D_e-kotoba%29%2C_one_of_the_%E2%80%9CT%C5%8Ddaiji_Fragments%E2%80%9D_%28T%C5%8Ddaiji-gire%29_MET_DP358033.jpg",
+   "width": 2911,
+   "height": 3880,
+   "license": "CC0",
+   "artist": "Creator:Minamoto no Toshiyori",
+   "credit": "This file was donated to Wikimedia Commons as part of a project by the Metropolitan Museum of Art. See the Image and Data Resources Open Access Policy",
+   "description": "Japan; Page from book, mounted as hanging scroll; Calligraphy",
+   "date": "1120date QS:P571,+1120-00-00T00:00:00Z/9"
+  }
+ ],
+ "books": [
+  {
+   "dir": "ndl/1017892",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1017892",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1017892/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1017892/images/111.jpg",
+     "thumb": "ndl/1017892/thumbs/111.jpg",
+     "frame": 111,
+     "original": "https://dl.ndl.go.jp/api/iiif/1017892/R0000111",
+     "width": 4043,
+     "height": 2531,
+     "rect": [
+      784,
+      424,
+      984,
+      1616
+     ],
+     "rotate": -90
+    }
+   ]
+  },
+  {
+   "dir": "ndl/1907743",
+   "title": "複製本 (1925 年)",
+   "year": 1925,
+   "source": "https://dl.ndl.go.jp/pid/1907743",
+   "iiif": "https://dl.ndl.go.jp/api/iiif/1907743/manifest.json",
+   "license": "保護期間満了 (国立国会図書館デジタルコレクション、インターネット公開)",
+   "credit": "国立国会図書館",
+   "frames": [
+    {
+     "file": "ndl/1907743/images/102.jpg",
+     "thumb": "ndl/1907743/thumbs/102.jpg",
+     "frame": 102,
+     "original": "https://dl.ndl.go.jp/api/iiif/1907743/R0000102",
+     "width": 3880,
+     "height": 2714,
+     "rect": [
+      590,
+      692,
+      2444,
+      1436
+     ]
+    }
+   ]
+  }
+ ]
+}
